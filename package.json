@@ -1,0 +1,27 @@
+{
+  "name": "to-do-list",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nicole-Alcantara/To-Do-List.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Nicole-Alcantara/To-Do-List/issues"
+  },
+  "homepage": "https://github.com/Nicole-Alcantara/To-Do-List#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "sqlit": "^2.0.0",
+    "sqlite3": "^5.1.7"
+  }
+}
